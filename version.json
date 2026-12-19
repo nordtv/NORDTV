@@ -1,7 +1,9 @@
 {
-  "build": 25,
-  "name": "2.15",
+  "build": 26,
+  "windows_build": 26,
+  "apk_build": 26,
+  "name": "2.16",
   "windows": "https://github.com/nordtv/NORDTV/releases/latest/download/nordtv-windows.zip",
   "apk": "https://github.com/nordtv/NORDTV/releases/latest/download/app-armeabi-v7a-release.apk",
-  "notes": "Filtre adulte amélioré, mise à jour automatique sur PC, accueil retouché."
+  "notes": "Mise à jour séparée Windows / Firestick."
 }
