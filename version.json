@@ -1,7 +1,7 @@
 {
   "build": 25,
   "name": "2.15",
-  "windows": https://github.com/nordtv/NORDTV/releases/latest/download/nordtv-windows.zip",
+  "windows": "https://github.com/nordtv/NORDTV/releases/latest/download/nordtv-windows.zip",
   "apk": "https://github.com/nordtv/NORDTV/releases/latest/download/app-armeabi-v7a-release.apk",
   "notes": "Filtre adulte amélioré, mise à jour automatique sur PC, accueil retouché."
 }
